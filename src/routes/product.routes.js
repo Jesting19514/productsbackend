@@ -23,7 +23,7 @@ import { uploadToCloudinary } from "../middlewares/uploadImage.js";
 import { isAdmin } from "../middlewares/isAdmin.js";
 
 //Importamos el middleware para validarId
-import { validateId } from "../middlewares/ValidateId.js";
+import { validateId } from "../middlewares/validateId.js";
 
 const router = Router();
 
