@@ -17,7 +17,7 @@ import { validateSchema } from '../middlewares/validateSchemas.js';
 import { orderSchema } from '../schemas/order.schemas.js';
 
 //Importamos el middleware para validarId
-import { validateId } from '../middlewares/ValidateId.js';
+import { validateId } from '../middlewares/validateId.js';
 
 const router = Router();
 //Obtener todas las ordenes para un usuario
